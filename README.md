@@ -1,0 +1,2 @@
+# blueprinthack-macropad
+macro pad

@@ -7,8 +7,7 @@ For Hack Club's Hackpad :)
 `Ho's Macropad` is a compact macro controller with keys arranged in a single row so the unit lays flat when stored. The linear layout reduces protrusions and makes the pad easy to slip into sleeves, pockets, or cases.
 
 ## Schematic
-![alt text](image-1.png)
-## Tagline
+![alt text](image-4.png)
 
 ## PCB
 ![alt text](image-2.png)

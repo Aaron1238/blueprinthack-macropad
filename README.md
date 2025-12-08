@@ -10,7 +10,7 @@ For Hack Club's Hackpad :)
 ![alt text](image-4.png)
 
 ## PCB
-![alt text](image-2.png)
+![alt text](image.png)
 Slim. Simple. Stowed.
 
 
